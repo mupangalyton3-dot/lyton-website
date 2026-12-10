@@ -1,20 +1,19 @@
-# Lyton Mupanga — Professional Website
+# Lyton Mupanga — Static Website V2
 
-Static HTML/CSS/JS website designed for GitHub + Netlify deployment.
+Multi-page HTML/CSS/JS site for GitHub + Netlify. No build command or framework required.
 
-## Before deploying
-Keep the existing image files from the current repository in the project root. The new site references:
-- `lyton-mupanga.jpg`
-- `lyton1.jpg` through `lyton26.jpg`
-- `lyton27.JPG`, `lyton28.JPG`, `lyton29.jpg`, `lyton30.jpg`, `lyton31.jpg`
+## Safe deployment
+1. Back up your current GitHub repository.
+2. Unzip this package and merge its contents into the repository root.
+3. Preserve all existing personal image files (`lyton-mupanga.jpg`, `lyton1.jpg` ... `lyton31.jpg`) and existing assets. This package references those root-level images and does not include or replace them.
+4. Check filename case exactly (for example `.jpg` vs `.JPG`).
+5. Commit once to `main`; Netlify should deploy automatically.
+6. Test every page and submit one contact-form test.
 
-The package intentionally does not replace your photographs.
+## Netlify Forms
+The form is named `contact`, includes `form-name`, and posts to `/success.html`. Ensure Netlify form detection is enabled. If detection was previously disabled, enabling it may require a new deploy before the form is detected. Check the Forms dashboard after deployment.
 
-## Deploy
-Replace the existing `index.html`, add the folders/files in this package to your GitHub repository, and commit to `main`. Your existing Netlify site is already connected to that repository, so the push should trigger a production deployment automatically.
+## Content integrity
+Venture profiles are intentionally conservative; verify current status and official links. Journal article pages are starter templates and must be replaced with final writing before promotion. Add only verified achievements, metrics, testimonials, publications and social URLs.
 
-## Important
-- The site uses the current Netlify URL: `https://lytonmupanga.netlify.app/`.
-- If you later buy a custom domain, update every canonical URL, Open Graph URL/image URL, JSON-LD URL, robots.txt and sitemap.xml to the new domain.
-- Contact form uses Netlify Forms. In Netlify, enable automatic form detection under Forms if it is not already enabled.
-- The social links included are only the profiles whose exact URLs are known from the existing website. Add other exact profile URLs when you have them; do not guess them.
+Canonical URLs and sitemap currently use https://lytonmupanga.netlify.app/.
